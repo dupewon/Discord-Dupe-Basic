@@ -1,0 +1,16 @@
+{
+  "name": "dupe-bot",
+  "version": "1.0.0",
+  "description": "Discord moderation bot",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
